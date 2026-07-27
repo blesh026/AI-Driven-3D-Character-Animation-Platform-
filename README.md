@@ -24,10 +24,15 @@ Layer 3 — Custom Motion Model (experimental)
   unnatural stretching in generated motion. Fully self-contained and
   trainable on a single consumer laptop GPU (RTX 3050, 6GB).
 
-Layer 4 — Retargeting
+Layer 4 — Retargeting (superseded, see note below)
   Blender Python scripts to retarget generated motion onto a rigged
   3D character (Mixamo), including automated bone-name resolution to
-  handle Blender's import-numbering quirks.
+  handle Blender's import-numbering quirks. Built for the custom
+  Layer 3 model's output — bypassed once EMAGE was integrated, since
+  EMAGE's SMPL-X output loads directly via the official SMPL-X Blender
+  add-on, with no custom retargeting step needed. Not a separate
+  project folder; documented here as part of the technical journey.
+
 
 Layer 5 — Realism & Production
   - Swapped in EMAGE (CVPR 2024) — a pretrained, audio-driven, full-body
