@@ -1,0 +1,5 @@
+# Ignore heavy weights and output meshes
+*.pkl
+*.npz
+*.obj
+*.blend
